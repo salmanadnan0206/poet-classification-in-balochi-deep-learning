@@ -1,0 +1,38 @@
+/home/rolex/.local/lib/python3.12/site-packages/pandas/core/arrays/masked.py:61: UserWarning: Pandas requires version '1.3.6' or newer of 'bottleneck' (version '1.3.5' currently installed).
+  from pandas.core import (
+Configuration loaded. Using device: cpu
+============================================================
+BALOCHI POET CLASSIFICATION - MODEL TRAINING
+============================================================
+
+Model: xlm-roberta-base
+Device: cpu
+Loading data splits...
+Train: 1168, Val: 251, Test: 251
+
+Number of classes: 3
+
+Loading tokenizer and model from xlm-roberta-base...
+Model loaded successfully!
+
+Creating datasets...
+
+Class weights (for imbalance handling):
+  Class 0: 0.647
+  Class 1: 0.832
+  Class 2: 3.973
+/home/rolex/Salman Adnan/HU Files/7th Semester/DL - Deep Learning/coding/train_model.py:96: FutureWarning: `tokenizer` is deprecated and will be removed in version 5.0.0 for `WeightedTrainer.__init__`. Use `processing_class` instead.
+  super().__init__(*args, **kwargs)
+
+============================================================
+STARTING TRAINING...
+============================================================
+Batch size: 16
+Learning rate: 2e-05
+Max epochs: 10
+Early stopping patience: 3
+============================================================
+
+/home/rolex/.local/lib/python3.12/site-packages/torch/utils/data/dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+{'loss': 1.1244, 'grad_norm': 2.3484091758728027, 'learning_rate': 3.6e-07, 'epoch': 0.136986301369863}
